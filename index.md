@@ -22,4 +22,4 @@ policies of their respective websites.
 
 ## Contact
 
-For privacy questions, contact: [your email address]
+For privacy questions, message me through linked in: https://www.linkedin.com/in/paul-michailidis-59043652/
